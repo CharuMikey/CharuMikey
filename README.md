@@ -1,2 +1,2 @@
 Hello!
-Enquiry : charublumer26@gmail.com
+For Enquiry : charublumer26@gmail.com
