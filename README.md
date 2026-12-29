@@ -5,7 +5,7 @@ I build full-stack web apps and explore machine learning and automation.
 
 <img align="right" width="42%" src="./assets/workspace.webp" alt="Developer working with code and data charts on two monitors" />
 
-- I use React and Node.js to build web apps, from civic reporting to shipment tracking.
+- I use React and Node.js to build web apps, from civic Issue reporting to shipment tracking.
 - For my final-year project, I’m studying how a model can detect lesions across consecutive MRI slices.
 - I worked as a Data Science Intern at Constient Global Solutions, building classification and regression models in Python.
 - I practice data structures and algorithms in Java on [LeetCode](https://leetcode.com/u/CharuMikey/).
